@@ -1,0 +1,11 @@
+# app-ads.txt dla "49 Focus: Peripheral Vision"
+# Plik dla Google AdMob: wskazuje, kto może sprzedawać reklamy w aplikacji. / For Google AdMob: lists who may sell ads in the app.
+# Wgraj go do GŁÓWNEGO katalogu strony (obok index.html), tak aby działał adres https://<login>.github.io/app-ads.txt
+# Opis krok po kroku: docs/dane-kontaktowe-i-strona.md (rozdział 4, krok 7), docs/monetyzacja.md (rozdział 2.4).
+#
+# CO ZROBIĆ PO ZAŁOŻENIU KONTA ADMOB:
+# 1. W AdMob: Aplikacje -> Wyświetl wszystkie aplikacje -> app-ads.txt (lub: Ustawienia konta -> app-ads.txt).
+# 2. Skopiuj stamtąd dokładną linię (z Twoim identyfikatorem wydawcy pub-...) i wklej ją poniżej, w osobnej linii BEZ znaku #.
+# 3. Usuń przykładową linię poniżej (ma # na początku, więc i tak jest ignorowana).
+#
+google.com, pub-4359349848636078, DIRECT, f08c47fec0942fa0
